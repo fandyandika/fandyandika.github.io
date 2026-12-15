@@ -33,9 +33,9 @@
 <main>
   <div class="brand"><span class="mark" aria-hidden="true">✦</span> Ijabah · IQRAVO</div>
   <h1>Kebijakan Privasi</h1>
-  <p class="date">Berlaku sejak 1 Agustus 2026</p>
+  <p class="date">Berlaku sejak 15 Desember 2026</p>
 
-  <div class="summary"><strong>Ringkasnya:</strong> versi Ijabah saat ini tidak mewajibkan akun, tidak menampilkan iklan, serta tidak mengumpulkan atau membagikan data pribadi kepada IQRAVO. Data penggunaan disimpan secara lokal di perangkat Anda.</div>
+  <div class="summary"><strong>Ringkasnya:</strong> Ijabah dapat dipakai sepenuhnya tanpa akun dan tidak menampilkan iklan. Tanpa login, data Anda hanya tersimpan di perangkat. Bila Anda memilih masuk dengan akun Google, data yang Anda cadangkan disimpan di server agar bisa dipulihkan, dan dapat Anda hapus kapan saja.</div>
 
   <h2>1. Tentang kebijakan ini</h2>
   <p>Kebijakan ini menjelaskan cara aplikasi Ijabah, yang dikembangkan oleh IQRAVO, menangani informasi ketika Anda menggunakan aplikasi Android Ijabah.</p>
@@ -48,24 +48,42 @@
     <li>doa pribadi yang Anda tulis melalui fitur Doa Saya; serta</li>
     <li>status onboarding dan pengaturan tampilan aplikasi.</li>
   </ul>
-  <p>Data tersebut tidak dikirim ke server IQRAVO dan tidak dibagikan kepada pihak lain oleh aplikasi.</p>
+  <p>Selama Anda tidak masuk dengan akun Google, data tersebut tidak dikirim ke server IQRAVO dan tidak dibagikan kepada pihak lain oleh aplikasi.</p>
 
-  <h2>3. Pengumpulan dan pembagian data</h2>
-  <p>Ijabah saat ini tidak menggunakan login, sinkronisasi cloud, SDK periklanan, maupun analytics pengguna. IQRAVO tidak mengumpulkan, menjual, atau membagikan data pribadi maupun data penggunaan Anda.</p>
+  <h2>3. Cadangan ke akun Google (opsional)</h2>
+  <p>Anda dapat masuk dengan akun Google agar data Ijabah dicadangkan dan bisa dipulihkan di perangkat lain. Fitur ini tidak wajib. Bila Anda memakainya, data berikut dikirim ke dan disimpan di server:</p>
+  <ul>
+    <li>alamat email, nama, dan foto profil akun Google Anda, sebagaimana diberikan Google saat Anda masuk, untuk mengenali akun Anda;</li>
+    <li>doa pribadi yang Anda tulis di Doa Saya;</li>
+    <li>daftar doa tersimpan dan hafalan beserta progresnya;</li>
+    <li>nama tampilan, pengaturan aplikasi dan tampilan, serta progres panduan umroh.</li>
+  </ul>
+  <p>Statistik penyelesaian, posisi baca terakhir, dan pengaturan pengingat tidak dicadangkan dan tetap di perangkat.</p>
+  <p>Data cadangan disimpan pada layanan Supabase di pusat data Singapura dan dikirim melalui koneksi terenkripsi (HTTPS). Akses dibatasi sehingga setiap akun hanya dapat membaca dan mengubah datanya sendiri. Doa Saya disimpan sebagai teks dan tidak dienkripsi secara khusus di sisi perangkat; karena itu, pengelola IQRAVO yang berwenang secara teknis dapat mengaksesnya untuk keperluan pemeliharaan. Kami tidak membaca, menjual, atau membagikan isi cadangan Anda, dan tidak memakainya untuk iklan.</p>
 
-  <h2>4. Koneksi dan layanan pihak ketiga</h2>
-  <p>Aplikasi dapat membuka halaman eksternal ketika Anda memilih suatu tautan, termasuk halaman kebijakan ini. Layanan seperti Google Play dan peramban perangkat beroperasi berdasarkan kebijakan privasi masing-masing. Ijabah tidak mengendalikan data yang diproses langsung oleh layanan tersebut.</p>
+  <h2>4. Pengumpulan dan pembagian data lainnya</h2>
+  <p>Ijabah tidak menggunakan SDK periklanan maupun analytics pengguna. IQRAVO tidak menjual atau membagikan data pribadi maupun data penggunaan Anda kepada pihak lain.</p>
 
-  <h2>5. Penyimpanan, penghapusan, dan keamanan</h2>
-  <p>Data lokal tetap berada di perangkat sampai Anda menghapusnya melalui fitur aplikasi, menghapus data aplikasi pada pengaturan Android, atau menghapus instalasi Ijabah. Backup Android untuk data aplikasi dinonaktifkan. Walaupun kami menerapkan langkah yang wajar, tidak ada metode penyimpanan elektronik yang dapat dijamin aman sepenuhnya.</p>
+  <h2>5. Koneksi dan layanan pihak ketiga</h2>
+  <ul>
+    <li><strong>Google</strong>: bila Anda masuk dengan akun Google, proses masuk dilakukan di halaman Google.</li>
+    <li><strong>Supabase</strong>: menyimpan akun dan data cadangan sebagaimana dijelaskan di atas.</li>
+    <li><strong>Expo</strong>: aplikasi menghubungi server Expo untuk memeriksa dan mengunduh pembaruan aplikasi. Permintaan ini tidak memuat data pribadi Anda.</li>
+  </ul>
+  <p>Pengingat zikir adalah notifikasi lokal yang dijadwalkan di perangkat; tidak ada data yang dikirim ke server untuk itu. Aplikasi juga dapat membuka halaman eksternal ketika Anda memilih suatu tautan. Layanan seperti Google Play dan peramban perangkat beroperasi berdasarkan kebijakan privasi masing-masing.</p>
 
-  <h2>6. Privasi anak</h2>
+  <h2>6. Penyimpanan, penghapusan, dan keamanan</h2>
+  <p>Data lokal tetap berada di perangkat sampai Anda menghapusnya melalui fitur aplikasi, menghapus data aplikasi pada pengaturan Android, atau menghapus instalasi Ijabah. Bila fitur cadangan Android aktif di perangkat Anda, data aplikasi dapat ikut tersimpan dalam cadangan perangkat di akun Google Anda sesuai pengaturan Android.</p>
+  <p>Data cadangan di server disimpan selama akun Anda ada. Anda dapat menghapus akun beserta seluruh data cadangannya kapan saja melalui <strong>Profil &rarr; Hapus akun dan data cloud</strong> di aplikasi, atau dengan mengikuti <a href="hapus-akun/">petunjuk penghapusan akun</a>. Penghapusan bersifat permanen; data di perangkat Anda tidak ikut terhapus.</p>
+  <p>Walaupun kami menerapkan langkah yang wajar, tidak ada metode penyimpanan elektronik yang dapat dijamin aman sepenuhnya.</p>
+
+  <h2>7. Privasi anak</h2>
   <p>Ijabah tidak secara khusus dirancang untuk anak di bawah 13 tahun dan tidak dengan sengaja mengumpulkan data pribadi anak.</p>
 
-  <h2>7. Perubahan kebijakan</h2>
-  <p>Kebijakan ini akan diperbarui apabila cara Ijabah menangani data berubah, misalnya ketika fitur akun atau sinkronisasi cloud diperkenalkan. Tanggal berlaku terbaru akan ditampilkan pada halaman ini.</p>
+  <h2>8. Perubahan kebijakan</h2>
+  <p>Kebijakan ini akan diperbarui apabila cara Ijabah menangani data berubah. Tanggal berlaku terbaru akan ditampilkan pada halaman ini.</p>
 
-  <h2>8. Kontak</h2>
+  <h2>9. Kontak</h2>
   <p>Pertanyaan mengenai privasi Ijabah dapat dikirim ke <a href="mailto:hello.iqravo@gmail.com">hello.iqravo@gmail.com</a>.</p>
 
   <footer>© 2026 IQRAVO. Kebijakan ini berlaku untuk aplikasi Ijabah dengan application ID <code>com.ijabah.app</code>.</footer>
